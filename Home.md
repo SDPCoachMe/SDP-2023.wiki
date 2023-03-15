@@ -1,1 +1,1 @@
-Welcome to the SDP-2023 wiki!
+This wiki contains a list of summaries for each sprint completed during the development of the SDP application.
