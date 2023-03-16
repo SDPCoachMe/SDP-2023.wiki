@@ -14,9 +14,14 @@ In the next sprints, I will make sure to plan more time for testing.
 
 
 # Yann
+My task was to create the Dashboard activity. As I got familiar with Compose, I thought the task would actually take less time than estimated as it only consisted in writing UI code, but in the end I underestimated the time for testing/building and making the code ready for the main branch. Also I spent too much time trying to figure out how to directly test mutable states in Compose, which ended up in simple UI tests as advised by the team.
+
+I will try to not fall into too ambitious tasks for next sprints, as getting maintanable, tested and CI-accepted code takes alone a lot of time.
 
 # Lindsay
 
 # Bryan (Scrum Master)
 
 # Overall team
+
+Yann's suggestion : we quickly developped a great team work ! :) We should however avoid assigning one team member to the whole activities linking part. 
