@@ -8,6 +8,7 @@ Since this was the first activity I got to test in kotlin with jetpack compose, 
 # Luca
 My task during this sprint was to convert the Google Authentication bootcamp to kotlin. I had a hard time testing the sign in related code, as I could not figure out how to mock the firebase google authentication. <br>
 To write the actual Google Authentication part for our application, I didn't have many difficulties. The only problem I encountered was that I forgot that every computer simulating our application needed to have their SHA-1 key in our Firebase project. Only once we added those, the otehr team members were able to login successfully.<br>
+
 For the last part, I wrote the backend for the EditProfileActivity. Here I finished coding more quickly than expected but then spent more time on the testing than anticipated.<br>
 In the next sprints, I will make sure to plan more time for testing.
 
