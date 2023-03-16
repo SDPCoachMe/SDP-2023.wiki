@@ -16,12 +16,16 @@ In the next sprints, I will make sure to plan more time for testing.
 # Yann
 My task was to create the Dashboard activity. As I got familiar with Compose, I thought the task would actually take less time than estimated as it only consisted in writing UI code, but in the end I underestimated the time for testing/building and making the code ready for the main branch. Also I spent too much time trying to figure out how to directly test mutable states in Compose, which ended up in simple UI tests as advised by the team.
 
-I will try to not fall into too ambitious tasks for next sprints, as getting maintanable, tested and CI-accepted code takes alone a lot of time.
+I will try to not fall into too ambitious tasks for next sprints, as getting maintainable, tested and CI-accepted code takes alone a lot of time.
 
 # Lindsay
+Overall this sprint went well as I was able to finish both of my tasks. The first task, was more about UI and went fine, getting used to Jetpack Compose at the same time. This task needed access to the database to store data, so I had to overlap the coding with that of the second task. The second task was about structuring the database and make it accessible easily, and it took some time to think ahead and get the structure right for the app. It was great to get the whole team to approve the database structure and the implementation went smoothly.
+
+I had a hard time for dependency injection and it was harder than I thought to get a clean way for the tests to automatically use a Mock database instead of firebase. Some build issues were had as well as some issues with method on futures not being in the used java version for the app but clean solutions were found. 
+I will try to pull changes from main branch into dev branch more often the next sprint to allow easier merges.
 
 # Bryan (Scrum Master)
 
 # Overall team
 
-Yann's suggestion : we quickly developped a great team work, especially with the weekly meetings ! :) We should however avoid assigning one team member to the whole activities linking part. 
+Yann's suggestion : we quickly developed a great team work, especially with the weekly meetings ! :) We should however avoid assigning one team member to the whole activities linking part. 
