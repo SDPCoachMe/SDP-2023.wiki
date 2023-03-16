@@ -24,4 +24,4 @@ I will try to not fall into too ambitious tasks for next sprints, as getting mai
 
 # Overall team
 
-Yann's suggestion : we quickly developped a great team work ! :) We should however avoid assigning one team member to the whole activities linking part. 
+Yann's suggestion : we quickly developped a great team work, especially with the weekly meetings ! :) We should however avoid assigning one team member to the whole activities linking part. 
