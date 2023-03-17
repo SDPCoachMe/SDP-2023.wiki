@@ -30,4 +30,6 @@ This sprint went pretty well, although the end was a bit stressful. As I was ass
 
 # Overall team
 
-Yann's suggestion : we quickly developed a great team work, especially with the weekly meetings ! :) We should however avoid assigning one team member to the whole activities linking part. 
+We quickly developed a great team work, especially with the weekly meetings ! :) We should have avoided assigning one team member to the whole activities linking part because that member then had to wait for everyone to finish their part.
+
+Overall, our time estimations were too low so, in the future, we will plan more time for our tasks, especially if they differ from tasks we have completed already as with unknown tasks, reading the docs online takes quite some time. 
