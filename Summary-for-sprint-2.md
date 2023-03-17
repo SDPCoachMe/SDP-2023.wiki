@@ -26,6 +26,8 @@ I will try to pull changes from main branch into dev branch more often the next 
 
 # Bryan (Scrum Master)
 
+This sprint went pretty well, although the end was a bit stressful. As I was assigned the task to link all the activities together, I needed to wait for everyone to finish their tasks before I could start mine, which meant I had to start my task the day before the end of the sprint. I also found an issue in the database code which lead to a bug in my code, but was hard to discover. Being the Scrum Master, I also had to do the demo, which I could only start coding and testing a few hours before midnight. I think that for the comfort of the Scrum Master, it might be a good idea to follow a strict rule of "PRs should be merged before the last Thursday of the sprint". Also, I've had to add a lot of TODOs in the code for things that were left unfinished, and it might be good to allocate some time in the sprint to fix such issues and do code refactoring, to make sur we keep a clean codebase that is easy to read and navigate through.
+
 # Overall team
 
 Yann's suggestion : we quickly developed a great team work, especially with the weekly meetings ! :) We should however avoid assigning one team member to the whole activities linking part. 
