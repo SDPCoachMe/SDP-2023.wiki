@@ -30,6 +30,8 @@ This sprint went pretty well, although the end was a bit stressful. As I was ass
 
 # Overall team
 
-We quickly developed a great team work, especially with the weekly meetings ! :) We should have avoided assigning one team member to the whole activities linking part because that member then had to wait for everyone to finish their part.
+We quickly developed a great team work, especially with the weekly meetings ! :) We should have avoided assigning one team member to the whole activities linking part because that member then had to wait for everyone to finish their part. More generally, it seems easier to assign the front end and back end of an activity to the same developper, to avoid one having to wait for the other. This was an issue for a lot of developpers during this sprint since most had to wait for the database methods to be finished for example.
 
-Overall, our time estimations were too low so, in the future, we will plan more time for our tasks, especially if they differ from tasks we have completed already as with unknown tasks, reading the docs online takes quite some time. 
+Overall, our time estimations were too low so, in the future, we will plan more time for our tasks, especially if they differ from tasks we have completed already as with unknown tasks, reading the docs online takes quite some time.
+
+As stated in Bryan's summary, it seems appropriate to follow a rule of "PRs should be merged before the last Thursday of the sprint". Taking care of code refactoring / keeping the code clean and removing TODOs is also an issue that needs to be addressed.
