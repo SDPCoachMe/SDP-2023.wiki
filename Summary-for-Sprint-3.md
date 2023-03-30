@@ -5,7 +5,7 @@
 # Luca (Scrum Master)
 This week, my tasks did not create any particular problems. I did not perfectly estimate the time for all my tasks but in the end, the average was a good fit in total. As I was the Scrum Master this sprint and had to plan the demo, I took over one task of a team member (allowing the editing of a user's favorite sports from the ProfileActivity) so that we would have a functional Application concerning the selected sports entries in the database. Otherwise the sports would have been deleted after editing the profile. This feature lead to me taking up a more time than intended for coding.
 
-Additionally, in one of my code reviews, I found two errors which lead to the code review taking longer than expected, as I also detailed how to fix the issues in my review text. Since I had an idea of how to fix the errors, I thought it would be most efficient to find a solution for them myself.
+Additionally, I found and fixed a bug causing tests to fail sometimes and in one of my code reviews, I found two errors which lead to the code review taking longer than expected, as I also detailed how to fix the issues in my review text. Since I had an idea of how to fix the errors, I thought it would be most efficient to find a solution for them myself.
 
 As already mentioned in the last sprint by Bryan, aiming for the last merges to the main branch to be completed by Wednesday evening takes a lot of pressure off the Scrum Master and the team as it allows for more time to prepare the demo and for potential problems to be fixed in time.
 
