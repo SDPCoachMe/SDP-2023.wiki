@@ -20,8 +20,15 @@ As already mentioned in the last sprint by Bryan, aiming for the last merges to 
 
 
 # Bryan
+The major issues I encountered this sprint were all more or less linked to the same factor: my time estimation for the tasks were too low. First of all, while refactoring the test tags, I didn’t take into account the time I would spend looking up online for the best way to make it modular (design phase). Also, when I implemented the location selection in the sign up activity, I chose to use Google’s Places API and I lost a big amount of time reading its documentation.
 
+For future sprint, I will thus try to take more into account the design/documentation phase in the time estimates of my tasks.
 
+Another few points:
+- I decided to take some time to install the version of Jacoco compatible with Jetpack Compose, and this turned out to take way more time than expected, given that I did not know much about maven and gradle. Here too, I had to read a lot of documentation, and more help from the SDF staff would have been really appreciated. Although I learned a lot in the process, I also lost a lot of time for this sprint.
+- I discovered very late in the process that Google Places API cannot be set up without adding billing details. This meant that about 4 hours worth of coding could not be merged into main given that we need to discuss with the coaches whether we want to/can enable billing or not. This touches both my tasks related to setting up location in the user profiles.
+
+From now on, I will try to spend less time on tasks which are not in the sprint backlog. I will also expect that APIs might not always be free and inform myself about this before starting to code.
 
 # Overall team
 In this sprint, having dependencies between different coders was solved in a very good way. As we were able to split the tasks into more small ones than previously, most of the dependencies were between smaller tasks. This meant that for most dependencies, the coder who had to wait for another tasks completion to integrate theyr feature, the wait time could be reduced to a minimum.
