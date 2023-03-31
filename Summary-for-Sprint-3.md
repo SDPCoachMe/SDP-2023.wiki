@@ -12,7 +12,9 @@ Additionally, I found and fixed a bug causing tests to fail sometimes and in one
 As already mentioned in the last sprint by Bryan, aiming for the last merges to the main branch to be completed by Wednesday evening takes a lot of pressure off the Scrum Master and the team as it allows for more time to prepare the demo and for potential problems to be fixed in time.
 
 # Yann
-For this sprint, I completed the task on showing the user location on the map, which took more time than estimated. Adding the map to the application did not raise any issues, but I underestimated the time needed to retrieve the user location data. I could update and add some UI tests but as in the bootcamp map of Damian, the google api makes the testing hard, especially when we use recently created Compose objects as in this project. I had also issues with handling device permissions for location and merging into the main.
+For this sprint, I completed the task on showing the user location on the map, which took more time than estimated. Adding the map to the application did not raise any issues, but I underestimated the time needed to retrieve the user location data. I could update and add some UI tests but as in the bootcamp map of Damian, the google api makes the testing hard, especially when we use recently created Compose objects as in this project. 
+
+I had also issues with handling device permissions for location and merging into the main. I had to resolve conflicts issued by the map when merging the other tasks of the team.
 
 I've also spent some time fixing a bug on a Intents race condition in tests, fix that I just integrated into my map-related task branch.
 
