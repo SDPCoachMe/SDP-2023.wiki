@@ -12,7 +12,11 @@ Additionally, I found and fixed a bug causing tests to fail sometimes and in one
 As already mentioned in the last sprint by Bryan, aiming for the last merges to the main branch to be completed by Wednesday evening takes a lot of pressure off the Scrum Master and the team as it allows for more time to prepare the demo and for potential problems to be fixed in time.
 
 # Yann
+For this sprint, I completed the task on showing the user location on the map, which took more time than estimated. Adding the map to the application did not raise any issues, but I underestimated the time needed to retrieve the user location data. I could update and add some UI tests but as in the bootcamp map of Damian, the google api makes the testing hard, especially when we use recently created Compose objects as in this project. I had also issues with handling device permissions for location and merging into the main.
 
+I've also spent some time fixing a bug on a Intents race condition in tests, fix that I just integrated into my map-related task branch.
+
+I could not complete my second task as it needed the location of nearby coaches which could not be implemented this sprint (related to the Places API issue in Bryan's summary). But in the end, I believe this would take less time as estimated as soon as the locations are available. I'm glad that I managed to make the user location retrieval work and provide the wanted map functionality in this sprint and I've really appreciated our teamwork this week.
 
 
 # Lindsay
@@ -31,7 +35,7 @@ Another few points:
 From now on, I will try to spend less time on tasks which are not in the sprint backlog. I will also expect that APIs might not always be free and inform myself about this before starting to code.
 
 # Overall team
-In this sprint, having dependencies between different coders was solved in a very good way. As we were able to split the tasks into more small ones than previously, most of the dependencies were between smaller tasks. This meant that for most dependencies, the coder who had to wait for another tasks completion to integrate theyr feature, the wait time could be reduced to a minimum.
+In this sprint, having dependencies between different coders created some issues, that where discussed all together. As we were able to split the tasks into more small ones than previously, most of the dependencies were between smaller tasks. This meant that for most dependencies, the coder who had to wait for another tasks completion to integrate theyr feature, the wait time could be reduced to a minimum.
 
 Additionally, the overall efficiency of working together and on one's own tasks, increased compared to the last sprint, as our team got better at android coding and the general Scrum development process.
 
