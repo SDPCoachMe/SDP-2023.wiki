@@ -21,7 +21,10 @@ I could not complete my second task as it needed the location of nearby coaches 
 
 # Lindsay
 
-
+This sprint went pretty well on my side. 
+I had to spend a little more time than expected on finishing the UI for the selection of favorite sports at signup on a specific activity, and having a complete test suite. I will be careful on planning enough time for UI tasks on next sprints.
+Backend coding and refactoring of the database related code was quite some work but the time estimation was accurate.
+We had to adapt a little more to each other's new code during this sprint but I think we handled it well and did not loose much time.
 
 # Bryan
 The major issues I encountered this sprint were all more or less linked to the same factor: my time estimation for the tasks were too low. First of all, while refactoring the test tags, I didn’t take into account the time I would spend looking up online for the best way to make it modular (design phase). Also, when I implemented the location selection in the sign up activity, I chose to use Google’s Places API and I lost a big amount of time reading its documentation.
