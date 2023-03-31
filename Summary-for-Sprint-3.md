@@ -35,7 +35,7 @@ Another few points:
 From now on, I will try to spend less time on tasks which are not in the sprint backlog. I will also expect that APIs might not always be free and inform myself about this before starting to code.
 
 # Overall team
-In this sprint, having dependencies between different coders created some issues, that where discussed all together. As we were able to split the tasks into more small ones than previously, most of the dependencies were between smaller tasks. This meant that for most dependencies, the coder who had to wait for another tasks completion to integrate theyr feature, the wait time could be reduced to a minimum.
+In this sprint, having dependencies between different coders created some issues, that where discussed all together. As we were able to split the tasks into more small ones than previously, most of the dependencies were between smaller tasks. This meant that for most dependencies, the coder who had to wait for another tasks completion to integrate their feature, the wait time could be reduced to a minimum.
 
 Additionally, the overall efficiency of working together and on one's own tasks, increased compared to the last sprint, as our team got better at android coding and the general Scrum development process.
 
