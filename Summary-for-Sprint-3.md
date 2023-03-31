@@ -1,5 +1,5 @@
 # Damian
-
+During this sprint, I was working on a first version of the schedule to display the events/meetings a user has planned. I found a good tutorial on how to create such a schedule which gave me the code skeleton to start off relatively quickly. The big part of the time I spent on the backend part however. Storing a list of objects (in this case Events) in the database was a new challenge. In the end, as Lindsay refactored the function getUser of the database I had to change quite some code, but now it is way cleaner than without Lindsay's changes. Those changes are also the reason why my tasks used up significantly more time than planned and expected. But since it was needed to complete both tasks completely to be able to even write any tests, I invested a bit more time in this sprint than previewed. Now that the basic schedule functionality is there, for the next sprint it should be better feasible to meet the time expectations.
 
 
 # Luca (Scrum Master)
