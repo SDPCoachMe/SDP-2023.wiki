@@ -16,7 +16,7 @@ For this sprint, I completed the task on showing the user location on the map, w
 
 I've also spent some time fixing a bug on a Intents race condition in tests, fix that I just integrated into my map-related task branch.
 
-I could not complete my second task as it needed the location of nearby coaches which could not be implemented this sprint (related to the Places API issue in Bryan's summary). We spent some time discussing about this with team, more precisely on how to store the locations in the database. But in the end, I believe my second task would take less time as estimated as soon as the locations are available. I'm glad that I managed to make the user location retrieval work and provide the wanted map functionality in this sprint and I've really appreciated our teamwork this week.
+I could not complete my second task as it needed the location of nearby coaches which could not be implemented this sprint (related to the Places API issue in Bryan's summary). We spent some time discussing about this with the team, more precisely on how to store the locations in the database. But in the end, I believe my second task would take less time as estimated as soon as the locations are available. I'm glad that I managed to make the user location retrieval work and provide the wanted map functionality in this sprint and I've really appreciated our teamwork this week.
 
 
 # Lindsay
