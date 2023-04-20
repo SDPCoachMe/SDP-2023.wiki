@@ -12,7 +12,7 @@ As I wrote the entire chat activity in this sprint, I had to add a lot of code. 
 Nevertheless, I was able to fully complete my tasks and add the chat feature to our application.
 
 # Yann
-For this sprint, I've refactored the way our application Dashboard was implemented, making it now built at the root content of each activity. This demanded to change the activities and adapt some UI layouts. Tests have also been changed and added to cope with the new dashboard behavior. Following this, the implementation of the map was also mainly modified, increasing mostly code readability and simplicity. I've also took the opportunity during this task to homogenize parts ouf our tests.
+For this sprint, I've refactored the way our application Dashboard was implemented, making it now built at the root content of each activity. This demanded to change the activities and adapt some UI layouts. Tests have also been changed and added to cope with the new dashboard behavior. Following this, the implementation of the map was also modified, increasing mostly code readability and simplicity. I've also took the opportunity during this task to homogenize parts ouf our tests.
 
 However, my second task didn't quite go as planned. It consisted in fixing a thread bug, which showed up in some tests during the last sprint after having added the google map to our application. I've spent a lot of time trying to figure out work arounds and understand the issue, without any success. As it does not profoundly affect our production application, it has been decided to leave the issue open : see issue #65 together with #80.
 
