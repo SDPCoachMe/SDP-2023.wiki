@@ -16,6 +16,13 @@ Nevertheless, I was able to fully complete my tasks and add the chat feature to 
 
 # Lindsay
 
+During this sprint, I started with a big refactoring task, to handle the current user email properly and not have it passed between activities in a not so convenient nor modular way. This task was long and needed to refactor the all code base and almost all tests as well. I was happy to finish it in the allocated time.
+Then I implemented a client-side caching module for the database. That went well.
+Finally, I added a feature to allow the user to press next after entering informations the app's forms, and have the focus change automatically switch to the next text field. I was able to implement this feature faster than expected, but the testing part was a real struggle at the begining before finding a neat solution, so it ended up great to have some time margin.
+
+Overall this sprint went nicely. 
+Many members of the team had to code on most of the codebase for their tasks, but we coordinated well and avoided merging troubles.
+I spent a bit more time than expected on code reviews, but this should be part of learning and I will try to be more efficient on this part next sprint.
 
 # Bryan
 
