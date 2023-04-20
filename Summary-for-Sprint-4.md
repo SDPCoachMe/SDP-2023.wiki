@@ -28,4 +28,4 @@ I spent a bit more time than expected on code reviews, but this should be part o
 
 
 # Overall team
-
+Generally, the team made big progress during this sprint. Lots of important features are implemented and work at this point. 
