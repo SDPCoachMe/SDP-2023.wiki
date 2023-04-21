@@ -28,7 +28,6 @@ Many members of the team had to code on most of the codebase for their tasks, bu
 I spent a bit more time than expected on code reviews, but this should be part of learning and I will try to be more efficient on this part next sprint.
 
 # Bryan
-# Bryan
 I did not come across during this sprint. Setting up Google Cloud Console to use Google Places API went pretty smoothly, although it did take me a bit more time than expected since I wanted to set up cost limits on the registered billing account.
 
 Other than that, I must say I probably underestimated the time it took me to do tests in general for all my tasks. Testing composable or activities that come from external library is much harder than I thought. For Google Places Autocomplete activity, I tried using UI Automator without success (it only worked locally, but not in the CI, for some weird reason), and I finally decided to mock the whole location selection process, which required a lot of modularization. For the Map activity, I also struggled to test Google Maps and it was finally decided to not test the markers for now. Experiencing with different testing techniques, frameworks, making sure tests are synchronized with UI loading time, refactoring code, all of this takes a lot of time when testing code that uses external library components. I will try to take this more into account for the next sprints.
