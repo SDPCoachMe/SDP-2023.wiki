@@ -5,11 +5,11 @@ Additionally, it is now possible to switch between weeks and thus to see events 
 This feature itself did not take me that long. The merging of all the branches however introduced some test failures that were quite hard to deal with. 
 
 # Luca
-In this sprint, my task was to implement the chat functionality for in-app messanging between users. This feature was one of the most intresting to implement for me so far, as it incorporated many different aspects of android programming, such as on value change listeners for the database and enabling certain actions based on the scroll state of an element (the scroll-to-bottom button).
+In this sprint, my task was to implement the chat functionality for in-app messanging between users. This feature was one of the most intresting to implement for me so far, as it incorporated many different aspects of android programming, such as on value change listeners for the database and enabling certain actions based on the scroll state of an element (the scroll-to-bottom button). I was able to fully complete my tasks and add the chat feature to our application.
 
 As I wrote the entire chat activity in this sprint, I had to add a lot of code. I also had not had a lot of experience with certain features that I used (such as the listener for the database). I also enjoyed adding new features to the chat such as the sent/read-by-recipient checkmarks which cost some extra time. For those reasons, it took me a little longer to complete the task than anticipated. Other than that, I did not have any particular problems in this sprint.
 
-I was able to fully complete my tasks and add the chat feature to our application.
+
 
 # Yann
 For this sprint, I've refactored the way our application Dashboard was implemented, making it now built at the root content of each activity. This demanded to change the activities and adapt some UI layouts. Tests have also been changed and added to cope with the new dashboard behavior. Following this, the implementation of the map was also modified, increasing mostly code readability and simplicity. I've also took the opportunity during this task to homogenize parts ouf our tests.
