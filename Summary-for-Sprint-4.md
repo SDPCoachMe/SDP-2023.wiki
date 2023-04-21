@@ -37,9 +37,11 @@ Other than that, I must say I probably underestimated the time it took me to do 
 # Overall team
 Generally, the team made big progress during this sprint. Lots of important features are implemented and work at this point. 
 
-The fact that only one branch (dashboard refactored) affected all other activities, the process of merging was better compared to previous sprints. 
+Because only two branches (dashboard and email refactoring) affected most other activities, the process of merging was easier compared to previous sprints. 
 
-Functionalitywise, most of the tasks could be finished successfully and on-time. The caching itself is implemented, but not used for all activities yet. 
+Functionalitywise, all of the tasks could be finished successfully and mostly on-time. The caching itself is implemented, but not used for all activities yet. 
 
-The time estimations improved a bit compared to the last sprint. Also, it became easier to have an intuition for separating the more important tasks/parts from the less important ones, which made the developping process more efficient.  
+The time estimations improved a bit compared to the last sprint. Also, it became easier to have an intuition for separating the more important tasks/parts from the less important ones, which made the development process more efficient.  
 Additionally, it helped a lot that we did one PR at a time so that the merging did not introduce unnecessary problems.
+
+Our team also communicated and coordinated well, allowing for smooth and efficient collaboration.
