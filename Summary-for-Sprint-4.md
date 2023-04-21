@@ -34,4 +34,8 @@ I spent a bit more time than expected on code reviews, but this should be part o
 # Overall team
 Generally, the team made big progress during this sprint. Lots of important features are implemented and work at this point. 
 
-Most of the different parts were quite independent of each other. Therefore, we only had one branch that was touching everyone (Dashboard). 
+The fact that only one branch (dashboard refactored) affected all other activities, the process of merging was better compared to previous sprints. 
+
+Functionalitywise, most of the tasks could be finished successfully and on-time. The caching itself is implemented, but not used for all activities yet. 
+
+The time estimations improved a bit compared to the last sprint. Also, it became easier to have an intuition for separating the more important tasks/parts from the less important ones, which made the developping process more efficient.  
