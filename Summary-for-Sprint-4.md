@@ -19,7 +19,6 @@ However, my second task didn't quite go as planned. It consisted in fixing a thr
 I've particularly appreciated how we managed to coordinate the teamwork during this sprint (as some tasks had to refactor the whole code base) especially in planning and sorting in advance the upcoming pull requests and merges into production.
 
 # Lindsay
-
 During this sprint, I started with a big refactoring task, to handle the current user email properly and not have it passed between activities in a not so convenient nor modular way. This task was long and needed to refactor the all code base and almost all tests as well. I was happy to finish it in the allocated time.
 Then I implemented a client-side caching module for the database. That went well.
 Finally, I added a feature to allow the user to press next after entering informations the app's forms, and have the focus change automatically switch to the next text field. I was able to implement this feature faster than expected, but the testing part was a real struggle at the begining before finding a neat solution, so it ended up great to have some time margin.
@@ -29,7 +28,10 @@ Many members of the team had to code on most of the codebase for their tasks, bu
 I spent a bit more time than expected on code reviews, but this should be part of learning and I will try to be more efficient on this part next sprint.
 
 # Bryan
+# Bryan
+I did not come across during this sprint. Setting up Google Cloud Console to use Google Places API went pretty smoothly, although it did take me a bit more time than expected since I wanted to set up cost limits on the registered billing account.
 
+Other than that, I must say I probably underestimated the time it took me to do tests in general for all my tasks. Testing composable or activities that come from external library is much harder than I thought. For Google Places Autocomplete activity, I tried using UI Automator without success (it only worked locally, but not in the CI, for some weird reason), and I finally decided to mock the whole location selection process, which required a lot of modularization. For the Map activity, I also struggled to test Google Maps and it was finally decided to not test the markers for now. Experiencing with different testing techniques, frameworks, making sure tests are synchronized with UI loading time, refactoring code, all of this takes a lot of time when testing code that uses external library components. I will try to take this more into account for the next sprints.
 
 # Overall team
 Generally, the team made big progress during this sprint. Lots of important features are implemented and work at this point. 
