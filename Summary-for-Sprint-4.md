@@ -39,4 +39,4 @@ The fact that only one branch (dashboard refactored) affected all other activiti
 Functionalitywise, most of the tasks could be finished successfully and on-time. The caching itself is implemented, but not used for all activities yet. 
 
 The time estimations improved a bit compared to the last sprint. Also, it became easier to have an intuition for separating the more important tasks/parts from the less important ones, which made the developping process more efficient.  
-In terms of organization, it helped a lot that we did one PR at a time so that the merging did not introduce unnecessary problems.
+Additionally, it helped a lot that we did one PR at a time so that the merging did not introduce unnecessary problems.
