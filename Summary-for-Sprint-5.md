@@ -1,5 +1,8 @@
 # Damian
+First, I implemented the caching functionality of the schedule. Now, the schedule starts on the current monday and has +-4 weeks as edges that determine when to prefetch and update the cache. So, whenever the currently shown monday reaches one of the edges, the cache updates the edges and prefetches from the database. 
+This task definitely took me longer than expected because I had to change the way events are stored in the database. The events are not stored inside the userInfo anymore. Just as the messages, the events are stored separately now. This was necessary to implement caching in an efficient manner.
 
+As second task, I added the possibility for a user to add events. The back-end took me a bit longer, because I had some difficulties with the event color. I used existing composables for the date picker, time picker, and color picker. The color picker however worked with SingleColor instead of Color, which made it difficult to switch between them and convert correctly. In the end, I found a workaround that assumes predefined colors and seems to work fine. Another small issue was that those composables do not have any modifiers, so the testing was more difficult. Some things could not really get tested, but I still managed to increase our overall code coverage by 1.6%.
 
 # Luca
 
