@@ -29,7 +29,13 @@ The biggest issue I encountered during this sprint was (again) related to testin
 
 Other than that, given the enormous amount of refactoring in Lindsay's task #111, it was decided in accordance with the Scrum Master that I would drop my 1h task #110 to help refactor code in #111. However, even with this extra effort, #111 could unfortunately not be merged in time for this week's meeting. It will thus be merged at the beginning of next sprint.
 
-Given that my task #109 depended on the code from #111, my commits for #109 were merged into the branch for #111. This means that #109 is completed and working properly, but the code is not merged yet due to its dependencies in task #111, itself not merged. I would like to emphasise that the late late merging of #111 was out of my control.
+Given that my task #109 depended on the code from #111, my commits for #109 were merged into the branch for #111. This means that #109 is completed and working properly, but the code is not merged yet due to its dependencies in task #111, itself not merged. I would like to emphasise that the late merging of #111 was out of my control.
 
 
 # Overall team
+
+As in every sprint so far, we were able to make a lot of progress and add some cool features to our application. Our team members communicated their progress very transparently and the pull request descriptions are very detailed and help the reviewer quickly understand what feature is being added and what design choices have been made.
+
+However, we had some issues with interdependence between tasks of two different members which made it hard to create a pull request for all tasks. Additionally, as the offline mode is a very large task and none of us had done anything in this direction before, even spending a lot more than 13 hours on it, did not suffice to finish this task. Therefore, this task will be completed in the next sprint.
+
+Nevertheless, our team is pleased with the outcome of this sprint and we learned a lot for the planning of our future tasks. Also, our application now contains all main features that we planned to add and, after the next sprint, it will also contain the offline mode.
