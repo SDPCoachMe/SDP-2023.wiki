@@ -25,7 +25,7 @@ I've appreciated the team communication this sprint, as the code base growing la
 
 My sprint consisted in the implementation of data persistence for the state of the app and coherence with the database.
 
-The implementation was harder than I thought and I had to spend a lot of time reading documentation and analysing which way was the best way to locally store data in android.
+The implementation was harder than I thought and I had to spend a lot of time reading documentation and analyzing which way was the best way to locally store data in android.
 
 The functionality consists in a CachingStore which will be the only thing accessed in the whole app. CachingStore interacts with the database, implements caching, and writes data back on the disk to have persistence of state when the app is closed.
 
