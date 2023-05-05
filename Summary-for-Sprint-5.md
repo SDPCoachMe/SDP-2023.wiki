@@ -15,7 +15,7 @@ My sprint consisted essentially in finding a better way to implement all the loc
 
 My two other tasks took less or the same time as estimated. They did not present any particular issues.
 
-I've particularly appreciated the team communication this sprint, as the code base growing larger and larger, each teammate explaining his parts and choices to help other developpment branches gives us all an enormous time gain.
+I've appreciated the team communication this sprint, as the code base growing larger and larger, each teammate explaining his parts and choices to help other developpment branches gives us all an enormous time gain.
 
 # Lindsay
 
