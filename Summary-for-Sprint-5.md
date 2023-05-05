@@ -23,6 +23,14 @@ I've appreciated the team communication this sprint, as the code base growing la
 
 # Lindsay
 
+My sprint consisted in the implementation of data persistence for the state of the app and coherence with the database.
+
+The implementation was harder than I thought and I had to spend a lot of time reading documentation and analysing which way was the best way to locally store data in android.
+
+The functionality consists in a CachingStore which will be the only thing accessed in the whole app. CachingStore interacts with the database, implements caching, and writes data back on the disk to have persistence of state when the app is closed.
+
+This functionality needed the refactoring of the whole codebase as some variables (like the current email) went from being synchronous to asynchronous. This refactoring of all activities and all tests took an enormous amount of time. Unfortunately, due to a very painful bug with Datastore, I was not able to launch the tests and therefore not able to merge code during this sprint.
+
 
 # Bryan
 The biggest issue I encountered during this sprint was (again) related to testing. As suggested by the SDP coaches, it was decided to refactor the package structure of the code to better understand which activity relates to which other activity. While it seemed a simple task (Android Studio can refactor everything automatically for you), it created a lot of issues related to testing: a lot of tests were not passing anymore. I suspect that it was related to the order in which UI tests are launched, which changed because of the refactoring. As I dug more into the code, I realized it was mostly related to synchronization issues with the UI, some of which I could not fix. Synchronization in UI testing seems to be really hard to get right, and I lost a lot of time in this. This is something I will now take more into account: UI testing is very very delicate and it can create very obscure synchronization bugs that can take a lot of time to fix.
