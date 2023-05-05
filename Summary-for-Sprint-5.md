@@ -11,7 +11,9 @@ The push notifications were very interesting to implement. I had to read up on q
 
 
 # Yann (Scrum Master)
+My sprint consisted essentially in finding a better way to implement all the location-related processes to allow a better code abstraction/modularization and more tests. This took me longer as expected as I had to handle with sometimes official deprecated or unprecise documentation and understand/use different APIs. In the end I've managed to provide all the needed features. 
 
+My two other tasks took less or the same time as estimated. They did not present any particular issues.
 
 # Lindsay
 
