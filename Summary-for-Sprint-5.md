@@ -29,7 +29,9 @@ The implementation was harder than I thought and I had to spend a lot of time re
 
 The functionality consists in a CachingStore which will be the only thing accessed in the whole app. CachingStore interacts with the database, implements caching, and writes data back on the disk to have persistence of state when the app is closed.
 
-This functionality needed the refactoring of the whole codebase as some variables (like the current email) went from being synchronous to asynchronous. This refactoring of all activities and all tests took an enormous amount of time. Unfortunately, due to a very painful bug with Datastore, I was not able to launch the tests and therefore not able to merge code during this sprint.
+This functionality needed the refactoring of the whole codebase as some variables (like the current email) went from being synchronous to asynchronous. This refactoring of all activities and all tests took an enormous amount of time. The whole codebase as well as tests were entirely refactored.
+
+Unfortunately, due to a very painful bug with Datastore, I was not able to launch the tests and therefore not able to merge code during this sprint.
 
 
 # Bryan
