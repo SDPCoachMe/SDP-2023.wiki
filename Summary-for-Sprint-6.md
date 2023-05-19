@@ -24,3 +24,12 @@ I was able to finish both of my tasks and have the functionality working nicely,
 # Bryan
 
 # Overall Team
+
+This destabilisation sprint was challenging but very interesting for the team.
+
+We managed to get all the functionality for group events working.
+
+The most difficult part was that there was lots of interdependence between tasks. The team communicated very well which allowed to have fast progress during the sprint and get all the tasks done. 
+In order to improve for next sprint, it is important to analyse clearly the dependences between tasks at the beginning to have the base features ready as soon as possible to get going with the rest of the tasks.
+
+The team is pleased with the outcome of this challenging sprint and the functionality of the app.
