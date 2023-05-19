@@ -1,4 +1,11 @@
 # Damian
+During this sprint, I added the feature that a coach can choose between private and group event when creating an event. 
+Once an event is saved, the user gets back to the schedule and sees the updated schedule, group events included.
+
+In the beginning of this sprint, I had to write the database functions needed by the team. However, as we all started our tasks at different times in the sprint, it was hard to implement everything as needed by the other team members. Next time I have such a task, I should plan things with the affected team members in a meeting, drawing all the flows a user/coach goes through. 
+
+After merging my PR of the main group event feature, I found a bug. As I knew that Bryan started to refactor quite some functions that concerned the bug, I and Luca helped him at the merge. We finally got the Bryan's branch working, the bug being fixed.
+This this was by far the most stressful sprint of the whole project.
 
 # Luca
 In this sprint, my task was to implement the group chats for group events. This task was very interesting as it required refactoring both the ChatActivity and the cloud functions to accomodate the new features. I also adapted the way contacts are displayed when viewing the messaging section. Now, the user can also see the last message sent in the chat like in most messaging apps. Preventing the cache from showing stale data was quite a task but I was able to accomplish that after a little while.
