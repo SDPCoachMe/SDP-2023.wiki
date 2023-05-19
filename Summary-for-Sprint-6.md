@@ -23,6 +23,8 @@ I was able to finish both of my tasks and have the functionality working nicely,
 
 # Bryan
 
+During this sprint, my task depended on a lot of others' work. To finish wiring up the GroupEventsListActivity and GroupEventDetailsActivity, I needed the database and local data persistence refactoring to be completed, and I also needed access to the database methods that allow to join a group event and fetch group events from the database. Given all those dependencies, I could only start writing tests and wiring up the data flows and intents in my activities in the last few days of the sprint. This generated quite a bit of stress, and I was finally able to merge only on Thursday night. Other than that, I encountered no particular issues in the completion of my tasks. The major issue was the interdependance of my tasks with others' which delayed a lot my workflow. This could not really be avoided, given the destabilization sprint goal was to implement one big feature, as opposed to small different unrelated features.
+
 # Overall Team
 
 This destabilisation sprint was challenging but very interesting for the team.
