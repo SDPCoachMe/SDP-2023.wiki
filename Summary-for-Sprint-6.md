@@ -9,6 +9,11 @@ This task took a little longer to accomplish than anticipated as there was a lar
 
 # Lindsay (Scrum Master)
 
+During this sprint I had to finish the offline-mode related tasks. These tasks required the refactoring of the whole codebase, including all activities and tests. Races appeared in many previously written tests that were not robust enough for more asynchronous actions happening in parallel, but I used the opportunity to refactor them so any further modification will be easier.
+
+It was challenging as many tasks depended on the merge of my code, so I tried to be as quick as possible to try and avoid blocking my teammates for too long.
+I was able to finish both of my tasks and have the functionality working nicely, with offline mode, data persistence even when fully closing the app and stale-data avoidance.
+
 # Bryan
 
 # Overall Team
