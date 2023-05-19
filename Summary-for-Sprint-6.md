@@ -14,6 +14,12 @@ This task took a little longer to accomplish than anticipated as there was a lar
 
 # Yann
 
+During this sprint, I've implemented the weather forecast pipeline. I've took some time to decide which design to follow and ended up chosing an MPV-like structure. This simplified the testing part and splitting a weather forecast retrieval into seperate subtasks. A weather cache was also added to the CachingStore making the weather forecast robust against offline mode.
+
+I've also helped Lindsay on the data-coherence-persistence branch to fix bugs, mainly those related to the merge with the new location pipeline.
+
+I've finally found a work around for our 'Not on main thread' issue thanks to a new comment on the public github issue. This enabled to uncomment the tests that were failing because of this bug.
+
 # Lindsay (Scrum Master)
 
 During this sprint I had to finish the offline-mode related tasks. These tasks required the refactoring of the whole codebase, including all activities and tests. Races appeared in many previously written tests that were not robust enough for more asynchronous actions happening in parallel, but I used the opportunity to refactor them so any further modification will be easier.
