@@ -23,5 +23,6 @@ This allowed me to check some of my backend code and allow Yann to focus more on
 
 # Bryan (Scrum Master)
 
+No big problems on my side during this short sprint. Implementing dark mode was a matter of details and took much longer than anticipated, but I could win some time in the way I implemented profile pictures which was quite simple (but still fully functional). However, the real issues came from the CI. Indeed, given the fact that we have more than 200 tests, with most of them being UI tests, we started to see weird issues in the CI where random tests would not pass (although they were passing locally) for no apparent reason. My guess is that it is related to a bad synchronization. But given the fact that a non-deterministic set of test do not pass on the CI, and this set is different for each re-run, it is hard to know if the issues come from our side or from non-deterministic issues of the UI testing libraries that we use. This considerably slowed down the merging process and it appears as a real issue in the course SDP itself (non-determinism of UI tests seems to be hard to avoid)
 
 # Team Summary
