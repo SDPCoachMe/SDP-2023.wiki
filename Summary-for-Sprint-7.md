@@ -32,5 +32,5 @@ No big problems on my side during this short sprint. Implementing dark mode was 
 
 # Team Summary
 
-In this sprint, the available time to do all the PRs was very short. The implementations themselves where done quite early, but since the CI took way longer, there was a lot of waiting time. Also, we have the feeling that the CI is quite random to pass or fail tests in the case where all tests pass locally and with connectedCheck. Maybe, this is due to not setting it up correctly or something else that is out of our control. 
+In this sprint, the available time to do all the PRs was very short. The implementations themselves where done quite early, but since the CI took way longer, there was a lot of waiting time. Also, we have the feeling that the CI is quite random to pass or fail tests in the case where all tests pass locally and with connectedCheck. This could be due to non-deterministic behavior of UI tests, or something on our side in the synchronization of asynchronous state loading. It is very hard to guess given that all tests pass locally, but it seems to be a major issue in the later stages of this course.
 All in all, the app got a very clean finish and is ready to be presented to the public. All of the tasks could be finished more or less as previewed and in time.
