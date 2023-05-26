@@ -15,3 +15,6 @@ In this short sprint I had to do two bugfixes and improve how the login was impl
 
 
 # Bryan (Scrum Master)
+
+
+# Team Summary
