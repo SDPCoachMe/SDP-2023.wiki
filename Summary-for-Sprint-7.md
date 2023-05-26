@@ -17,7 +17,7 @@ During this one week sprint, I did the backend code for the rating functionality
 I spent some time to clearly define how I thought the rating should be implemented and got the approval of the team.
 This turned out to be very useful as the implementation itself went very smoothly and faster than I thought.
 
-Therefore as time permitted, I coded some parts fo the frontend, including the display of the rating of each coach in the Nearby Coaches section and in the coach bubbles that appear when clicking on the marker of the main map.
+Therefore as time permitted, I coded some parts fo the frontend, including the display of the rating of each coach in the Nearby Coaches section and in the coach bubbles that appear when clicking on the markers of the main map.
 This allowed me to check some of my backend code and allow Yann to focus more on certain parts of the rating frontend.
 
 
